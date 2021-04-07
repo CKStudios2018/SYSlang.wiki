@@ -20,7 +20,7 @@ This is because of some necesary changes, which should be done before Nov. 2021,
 
 # SYSlang as a computer
 
-SYSlang's OS, SYStemware, is a designated SYSl OS. It uses SYSl to run it's Core, Desktop, Backend, Cache and to update it's GUI (Graphical User Interface (what you see on screen when using SYStemware)).
+SYSlang's OS, SYStemware, is a designated SYSl OS. It uses SYSl to run it's Core (Kernel), Desktop, Backend, Cache and to update it's GUI (Graphical User Interface (what you see on screen when using SYStemware)).
 
 With that in mind, SYStemware still has a _nogui_ interface at it's base. This is due to SYStemware having different forms, such as:
 
