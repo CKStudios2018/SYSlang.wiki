@@ -4,4 +4,4 @@ This Wiki will go over some of the more basic things, such as progress in the la
 
 ### More Docs
 
-For a full Doc on all the code functions, [click here!](https://docs.google.com/document/d/1pGIEeBDoBy7iL85BabAjHRIA6SznABof1AjNUcOL6xE/) (You may have to give the doc a while to load, it's long)
+For a full Doc on all the code functions, [click here!](https://docs.pipewarp.co.uk/SYSlang/) Hosted by PipeWarp!
